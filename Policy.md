@@ -26,15 +26,16 @@ Index  |
 - 그룹을 재미로 한번 만들어봤습니다.
 
 ### 관리자 명단(성명 가나다순)
-- [김용범](https://www.facebook.com/superblr)
 - [김청호](https://www.facebook.com/profile.php?id=100001381736489)
 - [김휘원](https://www.facebook.com/kim.hwiwon.5)
 - [배준현](https://www.facebook.com/jun0hyun)
-- [Seahun Sean Oh](https://www.facebook.com/seanoh1989)
 - [윤성국](https://www.facebook.com/koock.yoon)
-- [이지운](https://www.facebook.com/profile.php?id=100005976064724)
-- [임경안](https://www.facebook.com/sj3141)
-- [신지민](https://www.facebook.com/Nesffer)
+- [이지운](https://www.facebook.com/metr0jw)
+- [이승운](https://www.facebook.com/profile.php?id=100006991033554)
+- [문성주](https://www.facebook.com/profile.php?id=100004298821299)
+- [최주영](https://www.facebook.com/profile.php?id=100007905703294)
+- [김세진](https://www.facebook.com/talhwancompany)
+- [윤성수](https://www.facebook.com/sople1)
 
 
 ### 코무 GIT 가이드
