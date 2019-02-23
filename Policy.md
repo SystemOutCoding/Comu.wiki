@@ -31,7 +31,7 @@ Index  |
 - [배준현](https://www.facebook.com/jun0hyun)
 - [윤성국](https://www.facebook.com/koock.yoon)
 - [이지운](https://www.facebook.com/metr0jw)
-- [이승운](https://www.facebook.com/profile.php?id=100006991033554)
+- [이승윤](https://www.facebook.com/profile.php?id=100006991033554)
 - [문성주](https://www.facebook.com/profile.php?id=100004298821299)
 - [최주영](https://www.facebook.com/profile.php?id=100007905703294)
 - [김세진](https://www.facebook.com/talhwancompany)
